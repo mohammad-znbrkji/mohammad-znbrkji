@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Mohammad 👋
 
-<!--
-**mohammad-znbrkji/mohammad-znbrkji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Senior Software Engineer** based in Dubai, focused on building scalable, secure, and reliable web platforms.
 
-Here are some ideas to get you started:
+I work mainly with **Laravel, PHP, Node.js, Vue.js, MySQL/MariaDB, Redis, Linux, Nginx, HAProxy, and Cloudflare**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working on backend architecture, real-time systems, performance optimization, server infrastructure, and turning ideas into production-ready products.
+
+### Tech I use
+
+`PHP` · `Laravel` · `JavaScript` · `Node.js` · `Vue.js` · `MySQL` · `MariaDB` · `Redis` · `Linux` · `Nginx` · `HAProxy` · `Cloudflare`
+
+### Contact
+
+📍 Dubai, UAE
+📧 [mhdz.zenbarakji@gmail.com](mailto:mhdz.zenbarakji@gmail.com)
